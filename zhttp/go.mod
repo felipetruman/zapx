@@ -1,6 +1,6 @@
 module go.bobheadxi.dev/zapx/zhttp
 
-go 1.12
+go 1.25.0
 
 replace (
 	go.bobheadxi.dev/zapx/util => ../util
@@ -16,5 +16,14 @@ require (
 	go.bobheadxi.dev/zapx/zapx v0.6.4
 	go.bobheadxi.dev/zapx/ztest v0.6.4
 	go.uber.org/zap v1.10.0
-	golang.org/x/net v0.0.0-20190813141303-74dc4d7220e7 // indirect
+)
+
+require (
+	github.com/davecgh/go-spew v1.1.0 // indirect
+	github.com/go-chi/render v1.0.1 // indirect
+	github.com/pmezard/go-difflib v1.0.0 // indirect
+	go.uber.org/atomic v1.4.0 // indirect
+	go.uber.org/multierr v1.1.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	gopkg.in/yaml.v2 v2.2.2 // indirect
 )
